@@ -1,0 +1,11 @@
+# Arquivos compilados do Java
+bin/
+*.class
+
+# Arquivos de configuração de IDEs
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
